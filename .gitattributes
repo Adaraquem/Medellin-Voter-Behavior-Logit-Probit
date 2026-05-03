@@ -1,2 +1,60 @@
-# Auto detect text files and perform LF normalization
+# ------------------------------------------------------------------------------
+# Git Attributes Configuration
+# ------------------------------------------------------------------------------
+# This file ensures consistent line endings across different operating systems
+# and defines how Git should handle various file types (text vs binary).
+
+# Set default behavior to automatically handle line endings.
+# Text files will be normalized to LF in the repository.
 * text=auto
+
+# ------------------------------------------------------------------------------
+# Code and Scripts (Force LF)
+# ------------------------------------------------------------------------------
+*.py      text eol=lf
+*.ipynb   text eol=lf
+*.sh      text eol=lf
+*.js      text eol=lf
+*.html    text eol=lf
+*.css     text eol=lf
+*.json    text eol=lf
+
+# ------------------------------------------------------------------------------
+# Documentation and Metadata
+# ------------------------------------------------------------------------------
+*.md      text eol=lf
+*.txt     text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.toml    text eol=lf
+*.txt     text eol=lf
+LICENSE   text eol=lf
+CHANGELOG text eol=lf
+.gitignore     text eol=lf
+.gitattributes  text eol=lf
+requirements.txt text eol=lf
+
+# ------------------------------------------------------------------------------
+# Data and Binary Files
+# ------------------------------------------------------------------------------
+# Explicitly mark data formats as binary to prevent corruption by auto-conversions.
+*.csv     text eol=lf
+*.xlsx    binary
+*.xls     binary
+*.dta     binary
+*.sav     binary
+*.pkl     binary
+*.parquet binary
+*.pdf     binary
+*.zip     binary
+*.gz      binary
+
+# ------------------------------------------------------------------------------
+# Images
+# ------------------------------------------------------------------------------
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.ico     binary
+*.svg     text eol=lf
